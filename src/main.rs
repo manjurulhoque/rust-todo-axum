@@ -3,6 +3,7 @@ use dotenv::dotenv;
 use std::env;
 use sqlx::postgres::PgPoolOptions;
 mod db;
+mod error;
 mod handlers;
 mod models;
 
